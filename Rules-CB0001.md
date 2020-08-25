@@ -16,7 +16,7 @@ To fix a violation of this rule, ensure that there is a `CakeAliasCategory` (nam
 
 ## How to suppress violations
 
-It is not generally recommended to suppress this violation, false flags should be reported in the respective repository.
+It is not generally recommended to suppress this violation, and false flags should be reported in the respective repository.
 
 ### Changing severity using `.editorconfig`
 
@@ -26,7 +26,7 @@ The severity (and thus suppression) can be changed by using the editorconfig fil
 dotnet_diagnostic.CB0001.severity = none
 ```
 
-### Supress in project file
+### Suppress in project file
 
 You can suppress the warning by using the `<NoWarn>` element in the `csproj` project file.
 
@@ -49,6 +49,6 @@ Or by using pragma
 #pragma warning restore CB0001 // Missing Cake Alias Category
 ```
 
-## Additonal Links
+## Additional Links
 
 - https://cakebuild.net/docs/contributing/documentation#classes
