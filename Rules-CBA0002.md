@@ -1,4 +1,4 @@
-# CB0002 - Mark method aliases with `CakeMethodAlias` or `CakePropertyAlias` attribute
+# CBA0002 - Mark method aliases with `CakeMethodAlias` or `CakePropertyAlias` attribute
 
 ## Cause
 
@@ -23,8 +23,8 @@ Unless there is a false positive, this rule should **NOT** be suppressed, but in
 The severity (and thus suppression) can be changed by using the editorconfig file by using:
 ```editorconfig
 [*.cs]
-# CB0002: Missing attribute to mark method as an alias.
-dotnet_diagnostic.CB0002.severity = none
+# CBA0002: Missing attribute to mark method as an alias.
+dotnet_diagnostic.CBA0002.severity = none
 ```
 
 ### Suppress in project file
@@ -32,7 +32,7 @@ dotnet_diagnostic.CB0002.severity = none
 You can suppress the warning by using the `<NoWarn>` element in the `csproj` project file.
 
 ```xml
-<NoWarn>$(NoWarn);CB0002</NoWarn>
+<NoWarn>$(NoWarn);CBA0002</NoWarn>
 ```
 *NOTE: You may have to open and close the solution for the changes to take effect*
 
@@ -40,11 +40,11 @@ You can suppress the warning by using the `<NoWarn>` element in the `csproj` pro
 
 The violation can be suppressed in code using an attribute (either on class, or global)
 ```cs
-[SuppressMessage("Usage", "CB0002:Missing attribute to mark method as an alias.", Justification = "False Positive")]
+[SuppressMessage("Usage", "CBA0002:Missing attribute to mark method as an alias.", Justification = "False Positive")]
 ```
 
 Or by using pragma
 ```cs
-#pragma warning disable CB0002 // Missing attribute to mark method as an alias.
-#pragma warning restore CB0002 // Missing attribute to mark method as an alias.
+#pragma warning disable CBA0002 // Missing attribute to mark method as an alias.
+#pragma warning restore CBA0002 // Missing attribute to mark method as an alias.
 ```
