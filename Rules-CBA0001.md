@@ -23,7 +23,7 @@ It is not generally recommended to suppress this violation, and false flags shou
 The severity (and thus suppression) can be changed by using the editorconfig file by using:
 ```editorconfig
 [*.cs]
-dotnet_diagnostic.CB0001.severity = none
+dotnet_diagnostic.CBA0001.severity = none
 ```
 
 ### Suppress in project file
@@ -31,7 +31,7 @@ dotnet_diagnostic.CB0001.severity = none
 You can suppress the warning by using the `<NoWarn>` element in the `csproj` project file.
 
 ```xml
-<NoWarn>$(NoWarn);CB0001</NoWarn>
+<NoWarn>$(NoWarn);CBA0001</NoWarn>
 ```
 
 *NOTE: You may have to open and close the solution for the changes to take effect*
@@ -40,13 +40,13 @@ You can suppress the warning by using the `<NoWarn>` element in the `csproj` pro
 
 The violation can be suppressed in code using an attribute (either on class, or global)
 ```cs
-[SuppressMessage("Documentation", "CB0001:Missing Cake Alias Category", Justification = "False Positive")]
+[SuppressMessage("Documentation", "CBA0001:Missing Cake Alias Category", Justification = "False Positive")]
 ```
 
 Or by using pragma
 ```cs
-#pragma warning disable CB0001 // Missing Cake Alias Category
-#pragma warning restore CB0001 // Missing Cake Alias Category
+#pragma warning disable CBA0001 // Missing Cake Alias Category
+#pragma warning restore CBA0001 // Missing Cake Alias Category
 ```
 
 ## Additional Links
