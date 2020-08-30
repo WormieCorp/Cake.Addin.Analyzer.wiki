@@ -1,4 +1,4 @@
-# CB0001 - Mark alias classes with `CakeAliasCategory` attribute
+# CBA0001 - Mark alias classes with `CakeAliasCategory` attribute
 
 ## Cause
 
